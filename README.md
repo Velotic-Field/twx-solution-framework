@@ -1,6 +1,6 @@
 # Overview
 
-The Solution Framework is a solution developed by PTC Customer Success team that allows for the creation, modification, configuration, and securing of Solution Building Blocks. Use this solution to:
+The Solution Framework is a solution developed by Velotic Field team that allows for the creation, modification, configuration, and securing of Solution Building Blocks. Use this solution to:
 
 * Create new building blocks  
 * Extend/Customize Out-of-the-Box building blocks 
